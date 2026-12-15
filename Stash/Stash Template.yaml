@@ -238,72 +238,72 @@ rule-anchor:
 rule-providers:
   # === 拦截类规则 (最高优先级) ===
   BanProgramAD: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list'}
-  Reject: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Reject.list'}
-  AdGuardChinese: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/AdGuardChinese.list'}
-  EasyListChina: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Ads_EasyListChina.list'}
-  EasyListPrivacy: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Ads_EasyListPrivacy.list'}
-  Ads_limbopro: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Ads_limbopro.list'}
+  Reject: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Reject.list'}
+  AdGuardChinese: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AdGuardChinese.list'}
+  EasyListChina: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Ads_EasyListChina.list'}
+  EasyListPrivacy: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Ads_EasyListPrivacy.list'}
+  Ads_limbopro: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Ads_limbopro.list'}
 
   # === 应用与流媒体规则 ===
-  OpenAI: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/OpenAI/OpenAI.list'}
-  Claude: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Claude/Claude.list'}
-  Gemini: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Gemini/Gemini.list'}
-  Copilot: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Copilot/Copilot.list'}
-  AI: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/AI.list'}
-  Telegram: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Telegram.list'}
-  YouTube: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/YouTube.list'}
+  OpenAI: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/OpenAI/OpenAI.list'}
+  Claude: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list'}
+  Gemini: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Gemini/Gemini.list'}
+  Copilot: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Copilot/Copilot.list'}
+  AI: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AI.list'}
+  Telegram: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Telegram.list'}
+  YouTube: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/YouTube.list'}
   YouTubeMusic: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/YouTubeMusic/YouTubeMusic.list'}
-  Netflix: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Netflix.list'}
-  Disney: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Disney.list'}
-  Spotify: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Spotify.list'}
-  TikTok: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/TikTok.list'}
-  Twitter: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Twitter.list'}
-  Facebook: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Facebook.list'}
+  Netflix: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Netflix.list'}
+  Disney: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Disney.list'}
+  Spotify: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Spotify.list'}
+  TikTok: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/TikTok.list'}
+  Twitter: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Twitter.list'}
+  Facebook: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Facebook.list'}
   Reddit: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Reddit/Reddit.list'}
   Discord: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Discord/Discord.list'}
   Line: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Line/Line.list'}
   KakaoTalk: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/KakaoTalk/KakaoTalk.list'}
   Speedtest: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Speedtest/Speedtest.list'}
-  Google: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Google.list'}
-  AppleCN: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/AppleCN.list'}
-  AppleProxy: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/AppleServers.list'}
+  Google: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Google.list'}
+  AppleCN: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AppleCN.list'}
+  AppleProxy: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/AppleServers.list'}
   AppleNews: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AppleNews/AppleNews.list'}
-  Microsoft: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Microsoft.list'}
-  OneDrive: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/OneDrive.list'}
-  Github: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Github.list'}
+  Microsoft: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Microsoft.list'}
+  OneDrive: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/OneDrive.list'}
+  Github: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Github.list'}
   Cryptocurrency: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Cryptocurrency/Cryptocurrency.list'}
   Crypto: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Crypto.list'}
-  Paypal: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/PayPal.list'}
+  Paypal: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PayPal.list'}
   eBay: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/eBay/eBay.list'}
   Bestbuy: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Bestbuy/Bestbuy.list'}
   Amazon: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.list'}
-  Xbox: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Xbox.list'}
-  Steam: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Steam.list'}
-  Epic: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Epic.list'}
-  Games: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Game.list'}
+  Xbox: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Xbox.list'}
+  Steam: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Steam.list'}
+  Epic: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Epic.list'}
+  Games: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Game.list'}
   JOOX: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/JOOX/JOOX.list'}
   Deezer: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Deezer/Deezer.list'}
-  PrimeVideo: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/PrimeVideo.list'}
-  HBO: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/HBO.list'}
+  PrimeVideo: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PrimeVideo.list'}
+  HBO: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/HBO.list'}
   BBC: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BBC/BBC.list'}
   DAZN: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/DAZN/DAZN.list'}
   ViuTV: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ViuTV/ViuTV.list'}
   AbemaTV: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AbemaTV/AbemaTV.list'}
-  Bahamut: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Bahamut.list'}
-  ProxyMedia: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/ProxyMedia.list'}
+  Bahamut: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Bahamut.list'}
+  ProxyMedia: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/ProxyMedia.list'}
   ChinaMedia: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.list'}
   Bilibili: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/BiliBili/BiliBili.list'}
-  Emby: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Emby.list'}
+  Emby: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Emby.list'}
   Twitch: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Twitch/Twitch.list'}
 
   # === 基础分流与兜底规则 ===
-  Lan: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Lan.list'}
-  ProxyGFW: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/refs/heads/X/Stash/Rules/ProxyGFW.list'}
-  Proxy: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Proxy.list'}
-  Direct: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/Direct.list'}
-  ChinaDomain: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/ChinaDomain.list'}
-  ChinaIP: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/ChinaIP.list'}
-  ChinaASN: {!!merge <<: *class, url: 'https://github.com/Repcz/Tool/raw/X/Stash/Rules/ChinaASN.list'}
+  Lan: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Lan.list'}
+  ProxyGFW: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/ProxyGFW.list'}
+  Proxy: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Proxy.list'}
+  Direct: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Direct.list'}
+  ChinaDomain: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/ChinaDomain.list'}
+  ChinaIP: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/ChinaIP.list'}
+  ChinaASN: {!!merge <<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/ChinaASN.list'}
 
 rules:
   # === 最高优先级：广告拦截规则 ===
@@ -357,9 +357,9 @@ rules:
   - RULE-SET,ViuTV,🎞️ ViuTV
   - RULE-SET,AbemaTV,🖼️ AbemaTV
   - RULE-SET,Bahamut,📽 巴哈姆特
+  - RULE-SET,Bilibili,📽 哔哩哔哩
   - RULE-SET,ProxyMedia,🍿 境外媒体
   - RULE-SET,ChinaMedia,🍔 国内媒体
-  - RULE-SET,Bilibili,📽 哔哩哔哩
   - RULE-SET,Emby,🛋️ Emby
   - RULE-SET,Twitch,📺 Twitch直播
   - RULE-SET,Steam,🎮 游戏平台
