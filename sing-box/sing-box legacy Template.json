@@ -120,7 +120,7 @@
       "tag": "🚀 手动切换",
       "outbounds": [
         "AirPort name"
-      ],
+      ]
     },
     {
       "type": "urltest",
@@ -130,7 +130,7 @@
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "300s",
-      "tolerance": 50,
+      "tolerance": 50
     },
     {
       "type": "urltest",
@@ -873,7 +873,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -882,7 +882,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -891,7 +891,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -900,7 +900,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -909,7 +909,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -918,7 +918,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -927,7 +927,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -936,7 +936,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     },
     {
       "type": "urltest",
@@ -945,7 +945,7 @@
         "AirPort name"
       ],
       "url": "http://www.gstatic.com/generate_204",
-      "interval": "300s",
+      "interval": "300s"
     }
   ],
   "route": {
