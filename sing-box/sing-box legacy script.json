@@ -14,12 +14,18 @@ if (!name) {
 type = /^1$/.test(type) ? 'collection' : 'subscription'
 
 // ① 解析当前模板内容
-const parser = ProxyUtils.JSON5 || JSON
+const raw = $content ?? $files[0]
 let config
 try {
-  config = parser.parse($content ?? $files[0])
-} catch (e) {
-  throw new Error(`模板不是合法的 JSON: ${e.message ?? e}`)
+  // 优先用 JSON5（容忍尾逗号/注释）；没有就用严格 JSON
+  config = (ProxyUtils.JSON5 || JSON).parse(raw)
+} catch (e1) {
+  try {
+    // 兜底：去掉字符串之外的尾逗号后再按严格 JSON 解析
+    config = JSON.parse(stripTrailingCommas(raw))
+  } catch (e2) {
+    throw new Error(`模板不是合法的 JSON: ${e1.message ?? e1}`)
+  }
 }
 
 // ② 读取订阅，转换为 sing-box 节点
@@ -30,7 +36,9 @@ let data = await produceArtifact({
   platform: 'sing-box',
 })
 data = JSON.parse(data)
-const proxies = [...(data.outbounds ?? []), ...(data.endpoints ?? [])]
+const nodeOutbounds = data.outbounds ?? []
+const nodeEndpoints = data.endpoints ?? [] // wireguard / tailscale 等必须放进 endpoints，不能放 outbounds
+const proxies = [...nodeOutbounds, ...nodeEndpoints]
 log(`获取到 ${proxies.length} 个节点`)
 
 if (proxies.length === 0) {
@@ -81,10 +89,37 @@ config.outbounds.forEach(ob => {
 config.outbounds = config.outbounds.filter(ob => ob.tag !== PLACEHOLDER_TAG)
 
 // ⑥ 把真实节点对象本身也加进 outbounds 数组末尾
-config.outbounds.push(...proxies)
+config.outbounds.push(...nodeOutbounds)
+if (nodeEndpoints.length > 0) {
+  if (!Array.isArray(config.endpoints)) config.endpoints = []
+  config.endpoints.push(...nodeEndpoints)
+}
 
 $content = JSON.stringify(config, null, 2)
 log(`🔚 完成`)
+
+// 去掉字符串之外的尾逗号（逗号后面紧跟 } 或 ]）
+function stripTrailingCommas(text) {
+  let out = ''
+  let inStr = false
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i]
+    if (inStr) {
+      out += ch
+      if (ch === '\\') out += text[++i] ?? ''
+      else if (ch === '"') inStr = false
+      continue
+    }
+    if (ch === '"') { inStr = true; out += ch; continue }
+    if (ch === ',') {
+      let j = i + 1
+      while (j < text.length && /\s/.test(text[j])) j++
+      if (text[j] === '}' || text[j] === ']') continue
+    }
+    out += ch
+  }
+  return out
+}
 
 function log(v) {
   console.log(`[merge_nodes] ${v}`)
