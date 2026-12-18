@@ -286,14 +286,14 @@ rule-providers:
   Paypal: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PayPal.list'}
   eBay: {<<: *class, url: 'https://yfamilys.com/rule/eBay.list'}
   Bestbuy: {<<: *class, url: 'https://yfamilys.com/rule/Bestbuy.list'}
-  AmazonIP: {<<: *ip, url: 'https://yfamilys.com/rule/AmazonIP.list'}
+  PrimeVideo: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PrimeVideo.list'}
+  Amazon: {<<: *ip, url: 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Amazon/Amazon.list'}
   Xbox: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Xbox.list'}
   Steam: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Steam.list'}
   Epic: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Epic.list'}
   Games: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/Game.list'}
   JOOX: {<<: *class, url: 'https://yfamilys.com/rule/JOOX.list'}
   Deezer: {<<: *class, url: 'https://yfamilys.com/rule/Deezer.list'}
-  PrimeVideo: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/PrimeVideo.list'}
   HBO: {<<: *class, url: 'https://raw.githubusercontent.com/Repcz/Tool/X/Stash/Rules/HBO.list'}
   BBC: {<<: *class, url: 'https://yfamilys.com/rule/BBC.list'}
   DAZN: {<<: *class, url: 'https://yfamilys.com/rule/DAZN.list'}
@@ -345,7 +345,7 @@ rules:
   - RULE-SET,Paypal,🪙 贝宝支付
   - RULE-SET,eBay,🛒 电商平台
   - RULE-SET,Bestbuy,🛒 电商平台
-  - RULE-SET,AmazonIP,🛒 电商平台
+  - RULE-SET,Amazon,🛒 电商平台
   - RULE-SET,Line,📤 Line消息
   - RULE-SET,KakaoTalk,📢 KakaoTalk消息
   - RULE-SET,Telegram,📱 电报消息
