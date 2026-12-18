@@ -983,7 +983,7 @@
       {"rule_set": ["AppleNews"], "outbound": "📰 苹果新闻"},
       {"rule_set": ["Crypto", "Cryptocurrency", "OKX"], "outbound": "💰 加密货币"},
       {"rule_set": ["Paypal"], "outbound": "🪙 贝宝支付"},
-      {"rule_set": ["eBay", "Bestbuy", "AmazonIP"], "outbound": "🛒 电商平台"},
+      {"rule_set": ["eBay", "Bestbuy", "Amazon"], "outbound": "🛒 电商平台"},
       {"rule_set": ["Github"], "outbound": "🐙 Github"},
       {"rule_set": ["AI", "OpenAI", "Claude", "Gemini", "Copilot"], "outbound": "🤖️ 人工智能"},
       {"rule_set": ["Line"], "outbound": "📤 Line消息"},
@@ -1291,10 +1291,17 @@
         "update_interval": "3d", "download_detour": "🟢 直连"
       },
       {
-        "tag": "AmazonIP",
+        "tag": "PrimeVideo",
         "type": "remote",
         "format": "source",
-        "url": "https://testingcf.jsdelivr.net/gh/senshinya/singbox_ruleset@main/rule/AmazonIP/AmazonIP.json",
+        "url": "https://testingcf.jsdelivr.net/gh/Repcz/Tool@X/sing-box/Rules/PrimeVideo.json",
+        "update_interval": "3d", "download_detour": "🟢 直连"
+      },
+      {
+        "tag": "Amazon",
+        "type": "remote",
+        "format": "source",
+        "url": "https://testingcf.jsdelivr.net/gh/senshinya/singbox_ruleset@main/rule/Amazon/Amazon.json",
         "update_interval": "3d", "download_detour": "🟢 直连"
       },
       {
@@ -1337,13 +1344,6 @@
         "type": "remote",
         "format": "source",
         "url": "https://testingcf.jsdelivr.net/gh/senshinya/singbox_ruleset@main/rule/Deezer/Deezer.json",
-        "update_interval": "3d", "download_detour": "🟢 直连"
-      },
-      {
-        "tag": "PrimeVideo",
-        "type": "remote",
-        "format": "source",
-        "url": "https://testingcf.jsdelivr.net/gh/Repcz/Tool@X/sing-box/Rules/PrimeVideo.json",
         "update_interval": "3d", "download_detour": "🟢 直连"
       },
       {
