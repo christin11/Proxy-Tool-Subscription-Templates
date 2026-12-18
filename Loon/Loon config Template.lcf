@@ -123,9 +123,10 @@ https://yfamilys.com/rule/AppleProxy.list, policy=🚀 手动切换, tag=🍎 Ap
 https://yfamilys.com/rule/Cryptocurrency.list, policy=💰 Crypto, tag=Cryptocurrency, enabled=true
 https://yfamilys.com/rule/Crypto.list, policy=💰 Crypto, tag=Cryptocurrency, enabled=true
 https://yfamilys.com/rule/PayPal.list, policy=🪙 Paypal, tag=🪙 Paypal, enabled=true
-https://yfamilys.com/rule/AmazonIP.list, policy=🛒 Shopping, tag=🛒 Shopping, enabled=true
 https://yfamilys.com/rule/eBay.list, policy=🛒 Shopping, tag=🛒 Shopping, enabled=true
 https://yfamilys.com/rule/BestBuy.list, policy=🛒 Shopping, tag=🛒 Shopping, enabled=true
+https://yfamilys.com/rule/AmazonPrimeVideo.list, policy=📀 PrimeVideo, tag=📀 PrimeVideo, enabled=true
+https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Loon/Amazon/Amazon.list, policy=🛒 Shopping, tag=🛒 Shopping, enabled=true
 https://yfamilys.com/rule/GitHub.list, policy=🐙 GitHub, tag=🐙 GitHub, enabled=true
 https://yfamilys.com/rule/Line.list, policy=📤 Line, tag=📤 Line, enabled=true
 https://yfamilys.com/rule/KakaoTalk.list, policy=📢 KakaoTalk, tag=📢 KakaoTalk, enabled=true
@@ -142,7 +143,6 @@ https://yfamilys.com/rule/YouTubeMusic.list, policy=📹 YouTube, tag=🎵 YouTu
 https://yfamilys.com/rule/Netflix.list, policy=🎥 Netflix, tag=🎥 Netflix, enabled=true
 https://yfamilys.com/rule/Disney.list, policy=🎬 Disney+, tag=🎬 Disney+, enabled=true
 https://yfamilys.com/rule/HBO.list, policy=🎬 HBO, tag=🎬 HBO, enabled=true
-https://yfamilys.com/rule/AmazonPrimeVideo.list, policy=📀 PrimeVideo, tag=📀 PrimeVideo, enabled=true
 https://yfamilys.com/rule/BBC.list, policy=🗼BBC, tag=🗼BBC, enabled=true
 https://yfamilys.com/rule/DAZN.list, policy=🏟️ DAZN, tag=🏟️ DAZN, enabled=true
 https://yfamilys.com/rule/ViuTV.list, policy=🎞️ ViuTV, tag=🎞️ ViuTV, enabled=true
